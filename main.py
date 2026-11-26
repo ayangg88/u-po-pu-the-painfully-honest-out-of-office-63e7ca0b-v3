@@ -7,7 +7,11 @@ Writes a single painfully honest but still polite out-of-office auto-reply
 The line confesses a private habit a real employee would only admit in
 confidence — keeping the inbox at zero not out of efficiency but out of fear
 that any unread email is someone they disappointed — while staying warm and
-professional enough that a manager would let it stand. The confession is
+professional enough that a manager would let it stand. This beats the v2
+line, which confessed answering emails at midnight just to feel needed:
+inbox-zero out of fear of disappointing someone is a quieter, more
+universal insecurity than midnight emailing for validation, so it lands as
+more painfully honest and less self-congratulatory. The confession is
 about the sender's own insecurity, not about the workplace, and it ends on a
 courteous promise of a proper reply.
 """
